@@ -1,0 +1,9 @@
+playwright
+pytest
+pytest-playwright
+pytest-xdist
+allure-pytest
+requests
+python-dotenv
+faker
+pytest-rerunfailures
